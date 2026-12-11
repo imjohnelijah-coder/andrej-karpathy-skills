@@ -1,0 +1,50 @@
+{
+  ".claude-plugin/marketplace.json": {
+    "mtime": 1796958583.5937295,
+    "seen": 1796958591.094319,
+    "ast_hash": "caa8f7d40351fc927339cd3ab383b391",
+    "semantic_hash": ""
+  },
+  ".claude-plugin/plugin.json": {
+    "mtime": 1796958583.594099,
+    "seen": 1796958591.0943265,
+    "ast_hash": "5d0c2e4e60fadad7013639e11011b627",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1796958583.59413,
+    "seen": 1796958591.0943294,
+    "ast_hash": "e2bc4aa3d584ea3c6121404607b2fac1",
+    "semantic_hash": ""
+  },
+  "CURSOR.md": {
+    "mtime": 1796958583.59413,
+    "seen": 1796958591.0943308,
+    "ast_hash": "27c054ea4f62aa7427c170a82e62e353",
+    "semantic_hash": ""
+  },
+  "EXAMPLES.md": {
+    "mtime": 1796958583.59413,
+    "seen": 1796958591.0943325,
+    "ast_hash": "91d97fa4d72a51997a70f28268e1b5d1",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796958583.59413,
+    "seen": 1796958591.0943334,
+    "ast_hash": "2c53f1fce191015afb866aa591ccff33",
+    "semantic_hash": ""
+  },
+  "README.zh.md": {
+    "mtime": 1796958583.59413,
+    "seen": 1796958591.0943346,
+    "ast_hash": "9d2e8f051146b1113d6144739f1e4d40",
+    "semantic_hash": ""
+  },
+  "skills/karpathy-guidelines/SKILL.md": {
+    "mtime": 1796958583.5943875,
+    "seen": 1796958591.0943358,
+    "ast_hash": "568fe33228692e85543530ce376f695f",
+    "semantic_hash": ""
+  }
+}
